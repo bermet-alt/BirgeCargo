@@ -1,4 +1,3 @@
-
 document.getElementById('trackForm').addEventListener('submit', function (e) {
   e.preventDefault();
 
